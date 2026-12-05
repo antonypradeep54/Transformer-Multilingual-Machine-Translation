@@ -1,10 +1,12 @@
-# Project dependencies (versions to be pinned after Colab validation)
-torch
-numpy
-pandas
-matplotlib
-seaborn
-datasets
-tokenizers
-sacrebleu
-tqdm
+# Reference environment: Google Colab, Python 3.13, NVIDIA Tesla T4
+# Retain a compatible CUDA-enabled PyTorch installation in Colab.
+# Recorded versions; fresh standalone installation not validated.
+torch==2.14.1
+numpy==2.4.6
+pandas==2.2.3
+matplotlib==3.10.0
+seaborn==0.13.2
+datasets==4.8.5
+tokenizers==0.23.3
+sacrebleu==2.6.0
+tqdm==4.67.3
